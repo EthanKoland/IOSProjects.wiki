@@ -2,4 +2,6 @@ Hello, my name is Ethan Koland. Below are links to my completed and in-progress 
 
 
 Completed apps:  https://github.com/EthanKoland/CompletedIOSProjects.git 
+
+
 Inprogress Apps:  https://github.com/EthanKoland/InprogressIOSProjects.git
